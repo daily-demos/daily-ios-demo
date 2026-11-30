@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/daily-co/daily-client-ios.git",
       "state" : {
-        "revision" : "c164ac9b26d173e8c032e528a5d4cfff05893666",
-        "version" : "0.41.0"
+        "revision" : "740dd1b4c7a831adb2928f50b54ab8bf7771751f",
+        "version" : "0.42.0"
       }
     },
     {
