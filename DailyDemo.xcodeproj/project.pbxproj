@@ -28,9 +28,9 @@
 		CAE48E40266A8BDF00D2CA2E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CAE48E3F266A8BDF00D2CA2E /* Assets.xcassets */; };
 		CAE48E43266A8BDF00D2CA2E /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = CAE48E41266A8BDF00D2CA2E /* LaunchScreen.storyboard */; };
 		CAF2FBD327E9F296000F3F07 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = CAF2FBD227E9F296000F3F07 /* Main.storyboard */; };
-		CC9D8A9130BDC30800B9549D /* Daily in Frameworks */ = {isa = PBXBuildFile; productRef = CC9D8A9030BDC30800B9549D /* Daily */; };
-		CC9D8A9330BDC30800B9549D /* DailySystemBroadcast in Frameworks */ = {isa = PBXBuildFile; productRef = CC9D8A9230BDC30800B9549D /* DailySystemBroadcast */; };
-		CC9D8A9530BDC31200B9549D /* DailySystemBroadcast in Frameworks */ = {isa = PBXBuildFile; productRef = CC9D8A9430BDC31200B9549D /* DailySystemBroadcast */; };
+		CC9A30BF30DD611D00DFD535 /* Daily in Frameworks */ = {isa = PBXBuildFile; productRef = CC9A30BE30DD611D00DFD535 /* Daily */; };
+		CC9A30C130DD611D00DFD535 /* DailySystemBroadcast in Frameworks */ = {isa = PBXBuildFile; productRef = CC9A30C030DD611D00DFD535 /* DailySystemBroadcast */; };
+		CC9A30C330DD612400DFD535 /* DailySystemBroadcast in Frameworks */ = {isa = PBXBuildFile; productRef = CC9A30C230DD612400DFD535 /* DailySystemBroadcast */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -95,7 +95,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				9073BCF02ACAF9B300283154 /* ReplayKit.framework in Frameworks */,
-				CC9D8A9530BDC31200B9549D /* DailySystemBroadcast in Frameworks */,
+				CC9A30C330DD612400DFD535 /* DailySystemBroadcast in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -103,9 +103,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				CC9D8A9130BDC30800B9549D /* Daily in Frameworks */,
+				CC9A30BF30DD611D00DFD535 /* Daily in Frameworks */,
 				CA4D7A7C27A424F000AC547E /* Logging in Frameworks */,
-				CC9D8A9330BDC30800B9549D /* DailySystemBroadcast in Frameworks */,
+				CC9A30C130DD611D00DFD535 /* DailySystemBroadcast in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -212,7 +212,7 @@
 			);
 			name = DailyDemoScreenCaptureExtension;
 			packageProductDependencies = (
-				CC9D8A9430BDC31200B9549D /* DailySystemBroadcast */,
+				CC9A30C230DD612400DFD535 /* DailySystemBroadcast */,
 			);
 			productName = DailyDemoScreenCaptureExtension;
 			productReference = 9073BCEE2ACAF9B300283154 /* DailyDemoScreenCaptureExtension.appex */;
@@ -235,8 +235,8 @@
 			name = DailyDemo;
 			packageProductDependencies = (
 				CA4D7A7B27A424F000AC547E /* Logging */,
-				CC9D8A9030BDC30800B9549D /* Daily */,
-				CC9D8A9230BDC30800B9549D /* DailySystemBroadcast */,
+				CC9A30BE30DD611D00DFD535 /* Daily */,
+				CC9A30C030DD611D00DFD535 /* DailySystemBroadcast */,
 			);
 			productName = DailyDemo;
 			productReference = CAE48E33266A8BDD00D2CA2E /* DailyDemo.app */;
@@ -270,7 +270,7 @@
 			mainGroup = CAE48E2A266A8BDD00D2CA2E;
 			packageReferences = (
 				CA4D7A7A27A424F000AC547E /* XCRemoteSwiftPackageReference "swift-log" */,
-				CC9D8A8F30BDC30800B9549D /* XCRemoteSwiftPackageReference "daily-client-ios" */,
+				CC9A30BD30DD611D00DFD535 /* XCRemoteSwiftPackageReference "daily-client-ios" */,
 			);
 			productRefGroup = CAE48E34266A8BDD00D2CA2E /* Products */;
 			projectDirPath = "";
@@ -635,12 +635,12 @@
 				minimumVersion = 1.0.0;
 			};
 		};
-		CC9D8A8F30BDC30800B9549D /* XCRemoteSwiftPackageReference "daily-client-ios" */ = {
+		CC9A30BD30DD611D00DFD535 /* XCRemoteSwiftPackageReference "daily-client-ios" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/daily-co/daily-client-ios.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 0.42.0;
+				minimumVersion = 0.43.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
@@ -651,19 +651,19 @@
 			package = CA4D7A7A27A424F000AC547E /* XCRemoteSwiftPackageReference "swift-log" */;
 			productName = Logging;
 		};
-		CC9D8A9030BDC30800B9549D /* Daily */ = {
+		CC9A30BE30DD611D00DFD535 /* Daily */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = CC9D8A8F30BDC30800B9549D /* XCRemoteSwiftPackageReference "daily-client-ios" */;
+			package = CC9A30BD30DD611D00DFD535 /* XCRemoteSwiftPackageReference "daily-client-ios" */;
 			productName = Daily;
 		};
-		CC9D8A9230BDC30800B9549D /* DailySystemBroadcast */ = {
+		CC9A30C030DD611D00DFD535 /* DailySystemBroadcast */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = CC9D8A8F30BDC30800B9549D /* XCRemoteSwiftPackageReference "daily-client-ios" */;
+			package = CC9A30BD30DD611D00DFD535 /* XCRemoteSwiftPackageReference "daily-client-ios" */;
 			productName = DailySystemBroadcast;
 		};
-		CC9D8A9430BDC31200B9549D /* DailySystemBroadcast */ = {
+		CC9A30C230DD612400DFD535 /* DailySystemBroadcast */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = CC9D8A8F30BDC30800B9549D /* XCRemoteSwiftPackageReference "daily-client-ios" */;
+			package = CC9A30BD30DD611D00DFD535 /* XCRemoteSwiftPackageReference "daily-client-ios" */;
 			productName = DailySystemBroadcast;
 		};
 /* End XCSwiftPackageProductDependency section */
